@@ -19,3 +19,5 @@ praguri ventilator aer setabile din web.
 build-4: pentru fiecare tip de notificare alegi pe pagina masterului cat de zgomotoasa e (urgenta, importanta, normala, discreta, oprita).
 
 build-5: un singur buton Instaleaza pe master actualizeaza tot sistemul (masterul descarca fisierul slave-ului si i-l trimite prin reteaua locala, cu reincercari), canalul ntfy in litere mici, reincercari la update-ul din GitHub, semnal Wi-Fi afisat pe slave.
+
+build-6: slave-ul nu mai cauta singur pe GitHub (update-urile vin prin master), fara buton de revenire pe slave.

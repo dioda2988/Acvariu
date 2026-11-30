@@ -9,3 +9,9 @@ Fisierele publice NU contin parole: Wi-Fi, parolele web si cheile SinricPro rama
 
 build-2: deblocare automata a protectiei de pH (2 min sub limita), buton de deblocare 30 min,
 update din GitHub, reparatie la salvarea datei de calibrare.
+
+build-3: senzor de temperatura defect (incalzitorul lui se opreste + alarma), limita de supraincalzire 30 C pe slave,
+ora de pe internet cand ceasul RTC cade (fara ora deloc -> CO2 oprit), notificari pe telefon prin ntfy,
+jurnal de evenimente (/jurnal pe master, card pe slave), starea sondei pH dupa calibrare, timp CO2 pe zi,
+revenire automata la versiunea veche daca un update da eroare in primele 2 minute, cautare automata de update,
+praguri ventilator aer setabile din web.

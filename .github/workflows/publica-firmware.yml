@@ -1,0 +1,32 @@
+# Publica automat un Release din folderul firmware/ ori de cate ori se schimba firmware/VERSIUNE.
+# Placile (master si slave) cauta ultimul Release din acest repository si instaleaza
+# master_claude.bin / slave_cloude.bin daca tag-ul difera de versiunea lor.
+name: Publica firmware
+
+on:
+  push:
+    paths:
+      - "firmware/VERSIUNE"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Creeaza release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERS=$(tr -d '[:space:]' < firmware/VERSIUNE)
+          if gh release view "$VERS" >/dev/null 2>&1; then
+            echo "Release $VERS exista deja - actualizez fisierele"
+            gh release upload "$VERS" firmware/master_claude.bin firmware/slave_cloude.bin --clobber
+          else
+            gh release create "$VERS" firmware/master_claude.bin firmware/slave_cloude.bin \
+              --title "$VERS" --target "$GITHUB_SHA" \
+              --notes "Firmware acvariu $VERS (master + slave). Setarile salvate pe placi (Wi-Fi, parole, SinricPro) nu se schimba."
+          fi

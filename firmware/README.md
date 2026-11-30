@@ -15,3 +15,5 @@ ora de pe internet cand ceasul RTC cade (fara ora deloc -> CO2 oprit), notificar
 jurnal de evenimente (/jurnal pe master, card pe slave), starea sondei pH dupa calibrare, timp CO2 pe zi,
 revenire automata la versiunea veche daca un update da eroare in primele 2 minute, cautare automata de update,
 praguri ventilator aer setabile din web.
+
+build-4: pentru fiecare tip de notificare alegi pe pagina masterului cat de zgomotoasa e (urgenta, importanta, normala, discreta, oprita).

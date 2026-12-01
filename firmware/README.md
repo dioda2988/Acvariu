@@ -27,3 +27,5 @@ build-7: CO2 porneste oprit la repornire, senzorii de temperatura recunoscuti du
 build-8: paginile web impartite pe sectiuni (pe prima pagina doar ce se vede dintr-o privire, restul pe butoane), pagina de update se reincarca singura la 2 secunde si cat timp placa reporneste.
 
 build-9: slave-ul are port separat (8080) pentru comenzile masterului, ca pagina web deschisa pe slave sa nu mai blocheze legatura
+
+build-10: buton Opreste CO2 pe ecran (Componente) si pe web: opreste CO2 pana cand pH-ul urca iar la pragul de pornire

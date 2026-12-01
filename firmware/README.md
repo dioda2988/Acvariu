@@ -33,3 +33,5 @@ build-10: buton Opreste CO2 pe ecran (Componente) si pe web: opreste CO2 pana ca
 build-11: economie baterie pe master: ecran redus toata ziua cu aceeasi ora, fara animatie cat ecranul e redus, hotspot doar cand pica reteaua, procesor 160 MHz (setabil 240 din web), pauza in bucla
 
 build-12: graficul temperaturii aerului de la 18 la 32 C (inainte 23-28, sub 23 aparea linie plata); aerul e rosu doar sub 18 / peste 32
+
+build-13: slave-ul tine singur temperaturile cand pica legatura cu masterul (router cazut); grafic pH 3/6/12/24h pe web si pe ecran

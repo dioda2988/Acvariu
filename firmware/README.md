@@ -23,3 +23,5 @@ build-5: un singur buton Instaleaza pe master actualizeaza tot sistemul (masteru
 build-6: slave-ul nu mai cauta singur pe GitHub (update-urile vin prin master), fara buton de revenire pe slave.
 
 build-7: CO2 porneste oprit la repornire, senzorii de temperatura recunoscuti dupa adresa, pragul de siguranta pH al slave-ului vine de la master, parola pe incarcarea animatiilor, ecran nou (bara de stare, grafic pH 6 ore, alarme care se rotesc, lumina redusa noaptea), butoane Inapoi unificate.
+
+build-8: paginile web impartite pe sectiuni (pe prima pagina doar ce se vede dintr-o privire, restul pe butoane), pagina de update se reincarca singura la 2 secunde si cat timp placa reporneste.

@@ -29,3 +29,5 @@ build-8: paginile web impartite pe sectiuni (pe prima pagina doar ce se vede din
 build-9: slave-ul are port separat (8080) pentru comenzile masterului, ca pagina web deschisa pe slave sa nu mai blocheze legatura
 
 build-10: buton Opreste CO2 pe ecran (Componente) si pe web: opreste CO2 pana cand pH-ul urca iar la pragul de pornire
+
+build-11: economie baterie pe master: ecran redus toata ziua cu aceeasi ora, fara animatie cat ecranul e redus, hotspot doar cand pica reteaua, procesor 160 MHz (setabil 240 din web), pauza in bucla

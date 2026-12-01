@@ -35,3 +35,5 @@ build-11: economie baterie pe master: ecran redus toata ziua cu aceeasi ora, far
 build-12: graficul temperaturii aerului de la 18 la 32 C (inainte 23-28, sub 23 aparea linie plata); aerul e rosu doar sub 18 / peste 32
 
 build-13: slave-ul tine singur temperaturile cand pica legatura cu masterul (router cazut); grafic pH 3/6/12/24h pe web si pe ecran
+
+build-14: pornire manuala CO2 (ecran si web): merge pana pH ajunge la pragul de oprire sau pana o opresti manual; protectiile raman active

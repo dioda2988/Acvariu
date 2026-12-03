@@ -37,3 +37,7 @@ build-12: graficul temperaturii aerului de la 18 la 32 C (inainte 23-28, sub 23 
 build-13: slave-ul tine singur temperaturile cand pica legatura cu masterul (router cazut); grafic pH 3/6/12/24h pe web si pe ecran
 
 build-14: pornire manuala CO2 (ecran si web): merge pana pH ajunge la pragul de oprire sau pana o opresti manual; protectiile raman active
+
+build-15: becul de test eliminat (banda Bec de sub graficul pH si butoanele lui)
+
+build-16: textul TA de pe ecranul masterului se vede iar intreg (din build-12 iesea in afara ecranului); bulele nu mai trec peste TA si T2
